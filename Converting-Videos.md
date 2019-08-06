@@ -1,13 +1,11 @@
 
 #### What you need
- * [BAXTools Pack](https://github.com/MechanicalDragon0687/BAXTools/releases/latest)
+ * [BAXConverter](https://github.com/MechanicalDragon0687/BaxConverter/releases/latest)
  * MP4 video for boot animation (This will be cut off at the 10 second mark)
 
 #### Prep
 
-1. Make a new folder on your computer named `BAXTool`.
-1. Copy `BaxConverter.exe` from the `BAXTools.zip` to the `BAXTool` folder.
-1. Copy the 3 `.bat` scripts from the `BAXTools.zip` to the `BAXTool` folder.
+1. Extract the `BaxConverter.zip` to your PC. Do not run this from the zip.
 
 #### Making some animations
 
@@ -15,8 +13,10 @@
    * note: the dual screen option will rotate your video 90 degrees
 1. These files will be named the same as your mp4 with an additional `.bax` added to the end. Rename if desired but keep the `.bax` extension.
 
-#### Putting it all together
+#### Using some animations
 
 1. Create a folder called `bax` on SD root.
 1. Copy all your `.bax` files from the `BAXTool` folder to your `SD:/bax/` folder.
 1. Go test and make sure you get a boot animation.
+
+## If you have troubles, see [Troubleshooting](Troubleshooting)
