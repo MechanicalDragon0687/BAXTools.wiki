@@ -19,4 +19,4 @@
 1. Copy all your `.bax` files from the `BAXTool` folder to your `SD:/bax/` folder.
 1. Go test and make sure you get a boot animation.
 
-## If you have troubles, see [Troubleshooting](Troubleshooting)
+##### If you have troubles, see [Troubleshooting](Troubleshooting)
