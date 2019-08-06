@@ -2,16 +2,17 @@
  * This will install a modified version of b9s to your boot firm (firm0) in order to allow Luma3DS and other tools to work seamlessly.
  * The version of Bax loaded is modified to load boot.firm from SD root. This allows Luma3DS and other tools to work seamlessly.
 #### What you need
- * [BAXTools Pack](https://github.com/MechanicalDragon0687/BAXTools/releases/latest)
+
  * [SafeB9SInstaller](https://github.com/d0k3/SafeB9SInstaller/releases/latest)
+ * [BAX-MechDragon Mod](https://github.com/MechanicalDragon0687/BAX/releases/latest)
+ * [Boot9Strap-BAX Mod](https://github.com/MechanicalDragon0687/boot9strap-BaxLoader/releases/latest)
 
 #### Prep
 
-1. Extract `BAXTools.zip` to your PC
 1. Copy `Bax.firm` to your SD root
 1. Copy `SafeB9SInstaller.firm` from the SafeB9SInstaller release zip to your `SD:/luma/payloads/` folder
 1. Create a folder on SD root called `boot9strap` if it does not exist
-1. Copy `boot9strap.firm` and `boot9strap.firm.sha` to the `SD:/boot9strap/` folder
+1. Copy `boot9strap.firm` and `boot9strap.firm.sha` from the `boot9strap.zip` to the `SD:/boot9strap/` folder
 1. Create a folder on SD root called `bax` if it does not exist
 
 #### Installing Boot9Strap
