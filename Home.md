@@ -8,6 +8,6 @@
 
 #### Table of Contents
 1. [Table of Contents]()
-1. [Installing B9S & BAX](2-Installing-B9S)
+1. [Installing B9S & BAX](2-Installing-B9S-&-BAX)
 1. [Coverting Videos](3-Converting-Videos)
 1. [Troubleshooting](4-Troubleshooting)
