@@ -20,5 +20,5 @@
 1. Hold start and turn your 3DS on
 1. SafeB9SInstaller should load, follow the on screen prompts to install Boot9strap
 
-##### Continue to [Converting Videos](Converting-Videos)
-##### If you have troubles, see [Troubleshooting](Troubleshooting)
+##### Continue to [Converting Videos](3-Converting-Videos)
+##### If you have troubles, see [Troubleshooting](4-Troubleshooting)
